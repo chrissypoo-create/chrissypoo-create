@@ -1,16 +1,36 @@
-## Hi there 👋
+# Christopher Bances Serrano
 
-<!--
-**chrissypoo-create/chrissypoo-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building AI-powered business solutions. Bridging the gap between what AI can do and how businesses actually use it.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+
+I'm an entrepreneur and developer based in Chicago focused on building practical automation and AI tools. Previously I spent nearly 3 years in adtech, working with advertisers on performance strategy and creative solutions across TikTok.
+
+I came from the business and advertising side — University of Florida, advertising — and crossed over into Python and AI to build things myself rather than wait for someone else to build them.
+
+---
+
+## What I work with
+
+`Python` `Flask` `Git / GitHub` `Cursor` `Anthropic API` `Automation` `REST APIs`
+
+---
+
+## Current focus
+
+| Project | Description |
+|---|---|
+| **Qaute** | AI-powered tools that help small businesses close the gap between AI capability and real-world adoption. |
+| **Community board app** | A hyperlocal marketplace built with Flask — photo uploads, category filtering, apartment listings. |
+
+---
+
+## Background
+
+3 years in digital advertising and performance marketing at one of the world's largest social platforms. Before that: brand strategy, creative development, and media planning. I understand how businesses think, which shapes how I build for them.
+
+---
+
+Chicago, IL · Open to collabs to learn
